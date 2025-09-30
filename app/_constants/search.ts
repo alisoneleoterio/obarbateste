@@ -6,7 +6,7 @@ interface QuickSearchOption {
 export const quickSearchOptions: QuickSearchOption[] = [
   {
     imageUrl: "/cabelo.svg",
-    title: "Cabelo",
+    title: "Corte",
   },
   {
     imageUrl: "/barba.svg",
@@ -17,15 +17,7 @@ export const quickSearchOptions: QuickSearchOption[] = [
     title: "Acabamento",
   },
   {
-    imageUrl: "/massagem.svg",
-    title: "Massagem",
-  },
-  {
     imageUrl: "/sobrancelha.svg",
     title: "Sobrancelha",
-  },
-  {
-    imageUrl: "/hidratacao.svg",
-    title: "Hidratação",
   },
 ]

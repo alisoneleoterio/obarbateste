@@ -19,7 +19,6 @@ async function seedDatabase() {
       "https://utfs.io/f/5788be0e-2307-4bb4-b603-d9dd237950a2-17l.png",
       "https://utfs.io/f/6b0888f8-b69f-4be7-a13b-52d1c0c9cab2-17m.png",
       "https://utfs.io/f/ef45effa-415e-416d-8c4a-3221923cd10f-17n.png",
-      "https://utfs.io/f/ef45effa-415e-416d-8c4a-3221923cd10f-17n.png",
       "https://utfs.io/f/a55f0f39-31a0-4819-8796-538d68cc2a0f-17o.png",
       "https://utfs.io/f/5c89f046-80cd-4443-89df-211de62b7c2a-17p.png",
       "https://utfs.io/f/23d9c4f7-8bdb-40e1-99a5-f42271b7404a-17q.png",
@@ -29,80 +28,83 @@ async function seedDatabase() {
     ];
     // Nomes criativos para as barbearias
     const creativeNames = [
-      "Barbearia Vintage",
-      "Corte & Estilo",
-      "Barba & Navalha",
-      "The Dapper Den",
-      "Cabelo & Cia.",
-      "Machado & Tesoura",
-      "Barbearia Elegance",
-      "Aparência Impecável",
-      "Estilo Urbano",
-      "Estilo Clássico",
+      "O Barba Studio",
     ];
 
     // Endereços fictícios para as barbearias
     const addresses = [
-      "Rua da Barbearia, 123",
-      "Avenida dos Cortes, 456",
-      "Praça da Barba, 789",
-      "Travessa da Navalha, 101",
-      "Alameda dos Estilos, 202",
-      "Estrada do Machado, 303",
-      "Avenida Elegante, 404",
-      "Praça da Aparência, 505",
-      "Rua Urbana, 606",
-      "Avenida Clássica, 707",
+      "Avenida São Jorge, 2123 - Cidade Salvador, Jacareí/SP",
     ];
 
     const services = [
       {
-        name: "Corte de Cabelo",
-        description: "Estilo personalizado com as últimas tendências.",
-        price: 60.0,
+        name: "Corte Social",
+        description: "Visual elegante e versátil para qualquer ocasião.",
+        price: 30.0,
         imageUrl:
           "https://utfs.io/f/0ddfbd26-a424-43a0-aaf3-c3f1dc6be6d1-1kgxo7.png",
       },
       {
+        name: "Corte Degradê",
+        description: "Estilo personalizado com as últimas tendências.",
+        price: 35.0,
+        imageUrl:
+          "https://utfs.io/f/6b0888f8-b69f-4be7-a13b-52d1c0c9cab2-17m.png",
+      },
+      {
+        name: "Corte Na Tesoura",
+        description: "Acabamento clássico para um estilo sofisticado.",
+        price: 35.0,
+        imageUrl:
+          "https://utfs.io/f/2f9278ba-3975-4026-af46-64af78864494-16u.png",
+      },
+      {
         name: "Barba",
         description: "Modelagem completa para destacar sua masculinidade.",
-        price: 40.0,
+        price: 20.0,
         imageUrl:
           "https://utfs.io/f/e6bdffb6-24a9-455b-aba3-903c2c2b5bde-1jo6tu.png",
       },
       {
-        name: "Pézinho",
+        name: "Acabamento",
         description: "Acabamento perfeito para um visual renovado.",
-        price: 35.0,
+        price: 10.0,
         imageUrl:
           "https://utfs.io/f/8a457cda-f768-411d-a737-cdb23ca6b9b5-b3pegf.png",
       },
       {
         name: "Sobrancelha",
-        description: "Expressão acentuada com modelagem precisa.",
-        price: 20.0,
+        description: "Design preciso para valorizar sua expressão.",
+        price: 5.0,
         imageUrl:
           "https://utfs.io/f/2118f76e-89e4-43e6-87c9-8f157500c333-b0ps0b.png",
       },
       {
-        name: "Massagem",
-        description: "Relaxe com uma massagem revigorante.",
-        price: 50.0,
+        name: "Relaxamento",
+        description: "Fios alinhados e macios com aspecto natural.",
+        price: 20.0,
         imageUrl:
-          "https://utfs.io/f/c4919193-a675-4c47-9f21-ebd86d1c8e6a-4oen2a.png",
+          "https://utfs.io/f/988646ea-dcb6-4f47-8a03-8d4586b7bc21-16v.png",
       },
       {
-        name: "Hidratação",
-        description: "Hidratação profunda para cabelo e barba.",
-        price: 25.0,
+        name: "Luzes",
+        description: "Iluminação suave para destacar seu visual.",
+        price: 80.0,
         imageUrl:
-          "https://utfs.io/f/8a457cda-f768-411d-a737-cdb23ca6b9b5-b3pegf.png",
+          "https://utfs.io/f/0522fdaf-0357-4213-8f52-1d83c3dcb6cd-18e.png",
+      },
+      {
+        name: "Platinado (a partir de)",
+        description: "Tom moderno e marcante para transformar seu estilo.",
+        price: 100.0,
+        imageUrl:
+          "https://utfs.io/f/9f0847c2-d0b8-4738-a673-34ac2b9506ec-17r.png",
       },
     ];
 
-    // Criar 10 barbearias com nomes e endereços fictícios
+    // Criar 1 barbearia
     const barbershops = [];
-    for (let i = 0; i < 10; i++) {
+    for (let i = 0; i < 1; i++) {
       const name = creativeNames[i];
       const address = addresses[i];
       const imageUrl = images[i];
@@ -112,9 +114,9 @@ async function seedDatabase() {
           name,
           address,
           imageUrl: imageUrl,
-          phones: ["(11) 99999-9999", "(11) 99999-9999"],
+          phones: ["(12) 98276-9309"],
           description:
-            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ac augue ullamcorper, pharetra orci mollis, auctor tellus. Phasellus pharetra erat ac libero efficitur tempus. Donec pretium convallis iaculis. Etiam eu felis sollicitudin, cursus mi vitae, iaculis magna. Nam non erat neque. In hac habitasse platea dictumst. Pellentesque molestie accumsan tellus id laoreet.",
+            "Estilo e Qualidade.",
         },
       });
 
